@@ -32,7 +32,7 @@ I started with C and currently build projects with Kotlin.
 
 ### Platform
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
+![Cachy OS](https://img.shields.io/badge/chachy_os-badge?style=for-the-badge&logo=cachyos&logoColor=ffffff&color=00AA88)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 ### Skills
