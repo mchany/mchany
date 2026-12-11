@@ -18,22 +18,23 @@
     "buttons"
   ],
   "hidden": [
-    "streak"
+    "streak",
+    "wave"
   ],
   "hero": {
-    "greeting": "Hello World!",
-    "name": "mchany",
-    "subtitle": "I'm mchany, a high school student developer from South Korea",
+    "greeting": "Hello World! I'm",
+    "name": "",
+    "subtitle": "만들고 싶은걸 만드는 고등학생",
     "typing": false,
-    "avatarShape": "cookie",
+    "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "S.Korea"
+        "label": "South Korea"
       },
       {
         "icon": "code",
-        "label": "C · Python · JavaScript · Kotlin"
+        "label": "C • Python • JavaScript • Kotlin"
       }
     ]
   },
@@ -41,12 +42,16 @@
     "title": "About me",
     "items": [
       {
-        "icon": "person",
-        "label": "Highschool Student"
+        "icon": "book_ribbon",
+        "label": "High School Student"
       },
       {
         "icon": "code",
         "label": "Android and Web"
+      },
+      {
+        "icon": "favorite",
+        "label": "만들고 싶은걸 만들어요"
       }
     ]
   },
@@ -79,7 +84,7 @@
         "items": [
           {
             "icon": "desktop_windows",
-            "label": "Windows 11"
+            "label": "Windows"
           },
           {
             "icon": "brand:cachyos",
@@ -94,27 +99,9 @@
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "comcigan-neo",
-      "jihs-lostnfound",
-      "pi-timetable",
-      "CN-Tracker-DNS-Filter"
-    ],
-    "overrides": {
-      "comcigan-neo": {
-        "icon": "calendar_month"
-      },
-      "jihs-lostnfound": {
-        "icon": "language"
-      },
-      "pi-timetable": {
-        "icon": "brand:raspberrypi"
-      },
-      "CN-Tracker-DNS-Filter": {
-        "icon": "brand:adguard"
-      }
-    },
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -152,8 +139,7 @@
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": false,
-    "shape": "soft"
+    "card": true
   },
   "buttons": {
     "items": [
