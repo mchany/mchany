@@ -1,0 +1,288 @@
+{
+ "key": "8562e4c5",
+ "stars": 0,
+ "contributions": 481,
+ "repos": 10,
+ "followers": 15,
+ "languages": [
+  [
+   "JavaScript",
+   666051
+  ],
+  [
+   "Kotlin",
+   486233
+  ],
+  [
+   "Python",
+   104922
+  ],
+  [
+   "HTML",
+   31932
+  ],
+  [
+   "CSS",
+   17926
+  ],
+  [
+   "Java",
+   310
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 11,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 8
+ },
+ "pins": [
+  {
+   "name": "comcigan-neo",
+   "url": "https://github.com/mchany/comcigan-neo",
+   "text": "Kotlin과 Material You로 제작한 컴시간알리미 비공식 오픈소스 Android 클라이언트",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "comcigan",
+    "material-you",
+    "jetpack-compose",
+    "kotlin"
+   ]
+  },
+  {
+   "name": "jihs-lostnfound",
+   "url": "https://github.com/mchany/jihs-lostnfound",
+   "text": "중일고등학교 교내 분실물 및 습득물 찾기 게시판",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "pi-timetable",
+   "url": "https://github.com/mchany/pi-timetable",
+   "text": "라즈베리파이 기반 시간표/급식 단말기",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "CN-Tracker-DNS-Filter",
+   "url": "https://github.com/mchany/CN-Tracker-DNS-Filter",
+   "text": "Blocks Chinease trackers (Alibaba, Tencent, etc)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Mochy-Music",
+   "url": "https://github.com/mchany/Mochy-Music",
+   "text": "A modern, cool, sleek music player. made with <3",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "pi-timetable",
+   "url": "https://github.com/mchany/pi-timetable",
+   "text": "라즈베리파이 기반 시간표/급식 단말기",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "eduprivacy",
+   "url": "https://github.com/mchany/eduprivacy",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "pycomcigan",
+   "url": "https://github.com/mchany/pycomcigan",
+   "text": "컴시간 알리미 Python 라이브러리입니다.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "comcigan-neo",
+   "url": "https://github.com/mchany/comcigan-neo",
+   "text": "Kotlin과 Material You로 제작한 컴시간알리미 비공식 오픈소스 Android 클라이언트",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "comcigan",
+    "material-you",
+    "jetpack-compose",
+    "kotlin"
+   ]
+  },
+  {
+   "name": "productive-box",
+   "url": "https://github.com/mchany/productive-box",
+   "text": "Are you an early 🐤 or a night 🦉? Let's check out in gist",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "github-stats-box",
+   "url": "https://github.com/mchany/github-stats-box",
+   "text": "📌 Update a gist to contain your GitHub stats",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "jihs-lostnfound",
+   "url": "https://github.com/mchany/jihs-lostnfound",
+   "text": "중일고등학교 교내 분실물 및 습득물 찾기 게시판",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "mchany",
+   "url": "https://github.com/mchany/mchany",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "CN-Tracker-DNS-Filter",
+   "url": "https://github.com/mchany/CN-Tracker-DNS-Filter",
+   "text": "Blocks Chinease trackers (Alibaba, Tencent, etc)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
