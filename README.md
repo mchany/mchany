@@ -1,45 +1,23 @@
-# <p align="center"><br>Hello World!</p>
+<div align="center">
 
-<p align="center">
-  I'm mchany, a high school student developer from South Korea🇰🇷
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hello World! mchany"></picture>
 
-<p align="center">
-  <a href="https://github.com/mchany">
-    <img src="https://img.shields.io/badge/GitHub-mchany-181717?style=flat-square&logo=github" alt="GitHub" />
-  </a>
-  
-  <a href="https://codeberg.org/mchany">
-    <img src="https://img.shields.io/badge/Codeberg-mchany-181717?style=flat-square&logo=Codeberg" alt="Codeberg" />
-  </a>
-  
-</p>
+<a href="https://codeberg.org/mchany"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="codeberg"></picture></a>&nbsp;<a href="https://discord.com/users/1241047087978647703"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="auto" alt="discord"></picture></a>&nbsp;<a href="mailto:mchany.kindly712@passfwd.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="auto" alt="protonmail"></picture></a>
 
-----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-### About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-안녕하세요! 대한민국에 사는 고등학생 개발자 mchany입니다.
+<a href="https://github.com/mchany/comcigan-neo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-comcigan-neo-dark.svg"><img src="assets/project-comcigan-neo-light.svg" width="49%" alt="comcigan-neo"></picture></a>&nbsp;<a href="https://github.com/mchany/jihs-lostnfound"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jihs-lostnfound-dark.svg"><img src="assets/project-jihs-lostnfound-light.svg" width="49%" alt="jihs-lostnfound"></picture></a>
 
-처음에는 C를 배웠고, 현재는 Kotlin을 이용해 프로젝트를 개발하고 있습니다.
+<a href="https://github.com/mchany/pi-timetable"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pi-timetable-dark.svg"><img src="assets/project-pi-timetable-light.svg" width="49%" alt="pi-timetable"></picture></a>&nbsp;<a href="https://github.com/mchany/CN-Tracker-DNS-Filter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cn-tracker-dns-filter-dark.svg"><img src="assets/project-cn-tracker-dns-filter-light.svg" width="49%" alt="CN-Tracker-DNS-Filter"></picture></a>
 
-I'm mchany, a high school student developer living in South Korea.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-I started with C and currently build projects with Kotlin.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-### Contact
-[![Proton Mail](https://img.shields.io/badge/Proton_Mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:mchany.kindly712@passfwd.com)
+<a href="https://github.com/mchany?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
 
-### Platform
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Cachy OS](https://img.shields.io/badge/cachy_os-badge?style=for-the-badge&logo=cachyos&logoColor=ffffff&color=00AA88)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+<a href="https://metawka.github.io/expressive-profile/?from=mchany"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-### Skills
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)
-
-----
-![](./profile-3d-contrib/profile-night-view.svg)
+</div>

@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "login": "mchany",
+  "seed": "#E5484D",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hello World!",
+    "name": "mchany",
+    "subtitle": "I'm mchany, a high school student developer from South Korea",
+    "typing": false,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "S.Korea"
+      },
+      {
+        "icon": "code",
+        "label": "C · Python · JavaScript · Kotlin"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Highschool Student"
+      },
+      {
+        "icon": "code",
+        "label": "Android and Web"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:c",
+            "label": "C"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          }
+        ]
+      },
+      {
+        "title": "Platform",
+        "items": [
+          {
+            "icon": "desktop_windows",
+            "label": "Windows 11"
+          },
+          {
+            "icon": "brand:cachyos",
+            "label": "CachyOS"
+          },
+          {
+            "icon": "brand:android",
+            "label": "Android"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "comcigan-neo",
+      "jihs-lostnfound",
+      "pi-timetable",
+      "CN-Tracker-DNS-Filter"
+    ],
+    "overrides": {
+      "comcigan-neo": {
+        "icon": "calendar_month"
+      },
+      "jihs-lostnfound": {
+        "icon": "language"
+      },
+      "pi-timetable": {
+        "icon": "brand:raspberrypi"
+      },
+      "CN-Tracker-DNS-Filter": {
+        "icon": "brand:adguard"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:codeberg",
+        "url": "https://codeberg.org/mchany"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/1241047087978647703"
+      },
+      {
+        "icon": "brand:protonmail",
+        "url": "mailto:mchany.kindly712@passfwd.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": false,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
